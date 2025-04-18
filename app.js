@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import ReactDOM from 'react-dom/client';
 
 // Initialize WebsimSocket
 const room = new WebsimSocket();
@@ -465,5 +465,6 @@ function App() {
   );
 }
 
-ReactDOM.render(<App />, document.getElementById('root'));
-
+// Update to use createRoot (React 18 method)
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
